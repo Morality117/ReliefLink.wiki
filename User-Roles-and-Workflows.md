@@ -1,5 +1,3 @@
-# User Roles and Workflows
-
 ReliefLink enforces strict role-based access control across **Citizens (`resident`)**, **Volunteers (`volunteer`)**, and **Administrators (`admin`)**.
 
 ## 1. Citizen (`resident`)

@@ -1,5 +1,3 @@
-# Nexconn Chat and Notifications
-
 ## User Identification
 * Supabase UUIDs are deterministically mapped to Nexconn alphanumeric IDs via `toNexconnUserId(uuid)` (`"rl" + uuid.replace(/-/g, "")`).
 * On `Dashboards/chat.html`, `NCChatUIApplication` uses a `reqUserProfiles` hook backed by `userProfileCache` and `POST /api/chat/profiles`.

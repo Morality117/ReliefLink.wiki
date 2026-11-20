@@ -1,5 +1,3 @@
-# API Reference
-
 All `/api/*` endpoints (except `/api/health`, `/api/volunteer-applications`, and `/api/auth/ensure-profile`) require `Authorization: Bearer <supabase_access_token>`.
 
 ## Public & Account Endpoints

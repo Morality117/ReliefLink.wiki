@@ -1,5 +1,3 @@
-# Architecture
-
 ReliefLink is structured as a multi-page Vite frontend paired with a stateless Express 5 REST API that runs locally via `node server.js` and in production as a Vercel Serverless Function (`api/index.js`).
 
 ## Folder Structure

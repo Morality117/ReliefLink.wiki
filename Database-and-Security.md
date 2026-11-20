@@ -1,5 +1,3 @@
-# Database and Security
-
 ## Authentication & Authorization
 * **JWT Verification:** `backend/middleware/auth.middleware.js` validates every Bearer token via Supabase `auth.getUser(token)` and loads the user's `profiles` row.
 * **RBAC (`allowRoles`):** Route groups enforce role checks (`resident`, `volunteer`, `admin`).
